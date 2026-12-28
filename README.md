@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.0.2**](https://github.com/yumorgan34-netizen/Queens-Domain-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Queens-Domain-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Queens-Domain-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.0.3**](https://github.com/yumorgan34-netizen/Queens-Domain-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Queens-Domain-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Queens-Domain-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -18,7 +18,10 @@
 
 **Queen's Domain** لعبة على Steam بأسلوب فني مميز. يعرّب هذا المشروع نصوصها إلى العربية الفصحى: القوائم الرئيسية، الإعدادات، الحوارات، النصوص السردية، والترجمات الفرعية للمشاهد التمهيدية.
 
-**جديد v1.0.2:** تصحيح نص زر الإنهاء في القائمة الرئيسية (`إنهاء`)، وإعادة تجميع الحزمة النهائية مع الرقعة الكاملة.
+**جديد v1.0.3:** إصلاح جوهري لعرض النصوص الطويلة:
+- **الحوارات:** لم يعد ترتيب الأسطر معكوسًا؛ النص يُلفّ منطقيًا قبل تشكيله (حتى 54 حرفًا للسطر) ثم يُشكَّل كل سطر على حدة، فتظهر الجملة الأولى في الأعلى والأخيرة في الأسفل.
+- **أوصاف العناصر والكتب والنصوص الطويلة (حتى 46 حرفًا للسطر):** اختفى تقطّع/انعكاس السطر الثاني في الأوصاف الطويلة.
+- أُعيد بناء الرقعة (`QueensDomain-WindowsNoEditor_P.pak` — 2,758,945 بايت) والحزمة واللانشر من جديد.
 
 | | |
 |---|---|
@@ -26,9 +29,9 @@
 | **المعرّف على Steam** | [1799840](https://store.steampowered.com/app/1799840) |
 | **المنصة** | Steam · Windows |
 | **المحرك** | Unreal Engine 4 |
-| **الإصدار** | v1.0.2 — 2026-12-28 |
+| **الإصدار** | v1.0.3 — 2026-12-28 |
 | **نصوص معرّبة** | 2,300 نصًا |
-| **حجم حزمة ZIP** | 39.6 م.ب (41,528,895 بايت) |
+| **حجم حزمة ZIP** | 39.6 م.ب (41,548,015 بايت) |
 | **صيغة التوزيع** | لانشر مستقل `QueensDomainArabic.exe` + حزمة ZIP |
 
 ## ما الذي يشمله
@@ -39,19 +42,6 @@
 - **لانشر عربي مستقل:** يكتشف اللعبة تلقائيًا من Steam، يتحقق من ملفات الحزمة، يأخذ نسخة احتياطية، يثبّت الرقعة، ويزيلها بضغطة.
 - لا يلمس ملفات الحفظ أو تقدم اللاعب، ولا يحتاج Python ولا اتصالًا بالإنترنت.
 
-## لقطات من الإصدار
-
-<table>
-<tr>
-<td align="center" width="50%"><a href="docs/screenshots/01-launcher.png"><img src="docs/screenshots/01-launcher.png" width="420"></a><br><sub>واجهة اللانشر — الإصدار 1.0.2</sub></td>
-<td align="center" width="50%"><a href="docs/screenshots/02-main-menu.png"><img src="docs/screenshots/02-main-menu.png" width="420"></a><br><sub>القائمة الرئيسية بالعربية</sub></td>
-</tr>
-<tr>
-<td align="center" width="50%"><a href="docs/screenshots/03-intro.png"><img src="docs/screenshots/03-intro.png" width="420"></a><br><sub>المشهد الافتتاحي بترجمة عربية سفلية</sub></td>
-<td align="center" width="50%"><sub>الرقعة تُثبّت داخل مجلد اللعبة فقط، ولا تلمس ملفات الحفظ.</sub></td>
-</tr>
-</table>
-
 ## قبل التثبيت
 
 - نسخة أصلية من **Queen's Domain** على Steam (رقم اللعبة 1799840) — Windows.
@@ -60,7 +50,7 @@
 
 ## التثبيت
 
-1. نزّل الحزمة `Queen_s_Domain_ar_v1.0.2.zip` وفك ضغطها في مجلد فارغ.
+1. نزّل الحزمة `Queen_s_Domain_ar_v1.0.3.zip` وفك ضغطها في مجلد فارغ.
 2. شغّل `QueensDomainArabic.exe`.
 3. تأكّد من مجلد اللعبة (يُكتشف تلقائيًا من Steam عادةً)، وإن لم يظهر اضغط **«استعراض»**.
 4. اضغط **«ثبّت التعريب»**، ثم افتح اللعبة واستمتع بالعربية.
@@ -81,10 +71,10 @@ QueensDomainArabic.exe --uninstall --game "مسار مجلد اللعبة"
 ## التحقق من الحزمة
 
 ```bat
-certutil -hashfile Queen_s_Domain_ar_v1.0.2.zip SHA256
+certutil -hashfile Queen_s_Domain_ar_v1.0.3.zip SHA256
 ```
 
-البصمة في `SHA256SUMS.txt`: `1787f03ed78539293f9d47f247650ca3b95124528ef30bacd22766fb245c7c4f`
+البصمة في `SHA256SUMS.txt`: `a1a26e858a25511281bc7671ac654b57df5d964552627b2de717dd5c6d8f4044`
 
 ## ملاحظات
 
@@ -108,3 +98,5 @@ certutil -hashfile Queen_s_Domain_ar_v1.0.2.zip SHA256
 ## English
 
 An Arabic localization for **Queen's Domain** (Steam AppID 1799840): menus, settings, dialogues, narrative texts and intro subtitles — 2,300 strings translated into Modern Standard Arabic. The patch installs a single `.pak` (`QueensDomain-WindowsNoEditor_P.pak`) containing the Arabic/English locres tables and 14 embedded Arabic `.ufont` faces based on Vazirmatn (SIL OFL 1.1). A standalone Arabic launcher (`QueensDomainArabic.exe`) detects the Steam install, backs up, installs, verifies and removes the patch. No save files are touched; no Python or network connection is required. Unofficial fan localization by The Missing Level. All game assets and names belong to their owners.
+
+**v1.0.3:** fixes Arabic line wrapping in dialogue boxes and item descriptions/notes by pre-wrapping the logical text (54 chars for dialogue lines, 46 for descriptions/general text), shaping each line separately and isolating every visual line with LRO/PDF — dialogue lines now appear in the correct order and long descriptions no longer break or reverse.
